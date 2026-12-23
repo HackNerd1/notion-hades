@@ -6,6 +6,7 @@ import { IconLoading } from "@/icons/loading";
 import { Suspense } from "react";
 import JsonLd from "@/components/JsonLd";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Analytics } from "@vercel/analytics/next";
 import { generateWebsiteJsonLd } from "@/utils/jsonLd";
 
 const geistSans = Geist({
@@ -49,6 +50,7 @@ export default function RootLayout({
         </Suspense>
 
         <SpeedInsights />
+        <Analytics />
 
         {/* </ThemeProvider> */}
       </body>
